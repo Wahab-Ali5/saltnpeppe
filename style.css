@@ -1,0 +1,411 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    background-color: black;
+}
+
+.navber {
+    justify-content: end;
+    align-items: center;
+    display: flex;
+    width: 100%;
+    height: 100px;
+    background-color: black;
+}
+
+.lin {
+    font-size: 18px;
+    padding: 20px;
+    display: inline;
+    color: white;
+}
+
+.but1 {
+    padding: 10px;
+    font-size: 18px;
+    height: 45px;
+    border-radius: 25px;
+    background-color: black;
+    color: white;
+    border: 1px solid white;
+}
+
+.but2 {
+    /* width: 200px; */
+    padding: 10px;
+    font-size: 20px;
+    height: 45px;
+    border-radius: 25px;
+    background-color: red;
+    color: white;
+}
+
+#naber {
+    border-radius: 60px;
+    width: 90px;
+    background-color: red;
+    color: white;
+}
+
+.div1 {
+    position: relative;
+    left: -300px;
+}
+
+.div3 {
+    justify-content: center;
+}
+
+/* *******************************888 */
+.div4 {
+    display: flex;
+    color: white;
+    justify-content: center;
+}
+
+.div5 {
+    font-size: 20px;
+    width: 500px;
+}
+
+.sp1 {
+    font-size: 45px;
+}
+
+.div6 {
+    display: flex;
+    color: white;
+    justify-content: center;
+    position: relative;
+    top: 25px;
+}
+
+.div7 {
+    /* flex-direction:column; */
+    display: flex;
+    justify-content: space-around;
+}
+
+.im-1 {
+    width: 200px;
+    height: 150px;
+    background-color: white;
+}
+
+.bu-1 {
+    color: white;
+    background-color: black;
+    border: 1px solid white;
+    border-radius: 30px;
+    position: relative;
+    left: 40px;
+    /* display: flex; */
+    /* justify-content: center; */
+    height: 50px;
+    width: 120px;
+}
+
+.div8 {
+    display: flex;
+    color: white;
+    justify-content: center;
+}
+
+.h-1 {
+    color: white;
+    font-size: 56px;
+    width: 500px;
+}
+
+.c-1 {
+    display: flex;
+    color: white;
+    justify-content: center;
+}
+
+.p-1 {
+    display: flex;
+    color: white;
+    justify-content: center;
+}
+
+.faderdiv {
+    color: gray;
+    background-image: url(./bgimg.webp);
+}
+
+/* cade 1 */
+.cdiv1 {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-around;
+}
+
+.cp1 {
+    font-size: 20px;
+    color: red;
+}
+
+.ch1 {
+    color: white;
+}
+
+.cspan {
+    font-size: 50px;
+}
+
+.cspan2 {
+    font-size: 26px;
+}
+
+.cp2,
+.cp3 {
+    color: white;
+    font-size: 15px;
+}
+
+.cb-1 {
+    background-color: black;
+    border: 1px solid white;
+    color: white;
+    width: 150px;
+    height: 55px;
+    border-radius: 50px;
+    font-size: 15px;
+}
+
+/* cade 1 end  */
+.cdiv2 {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.cp2 {
+    font-size: 20px;
+    color: red;
+}
+
+.ch2 {
+    color: white;
+}
+
+.cspan {
+    font-size: 50px;
+}
+
+.cspan2 {
+    font-size: 26px;
+}
+
+.cp3,
+.cp4 {
+    color: white;
+    font-size: 15px;
+}
+
+.cb-2 {
+    background-color: black;
+    border: 1px solid white;
+    color: white;
+    width: 150px;
+    height: 55px;
+    border-radius: 50px;
+    font-size: 15px;
+}
+
+/* cade end */
+/* smoll cade  */
+.sch1 {
+    display: flex;
+    text-align: center;
+    width: 390px;
+    font-size: 15px;
+    color: white;
+    justify-content: center;
+}
+.scs1{
+    font-size: 60px ;
+}
+.cred{
+    text-align: center;
+    font-size: 10px;
+    color: red;
+}
+.sch2{
+    text-align: center;
+    color: white;
+}
+.scspan{
+    font-size: 25px;
+}
+.scp1{
+    text-align: center;
+    color: white;
+}
+.contener{
+   display: flex;
+   justify-content:space-evenly;
+}
+.scbu1{
+    background-color: black;
+    border: 1px solid white;
+    color: white;
+    width: 150px;
+    height: 55px;
+    border-radius: 50px;
+    font-size: 15px;
+    position: relative;
+left: 60px;
+}
+/* 888888888888888888888888888888888888 */
+.bch1{
+    color: white;
+    font-size: 30px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    width: 500px;
+    /* align-items: center; */
+    /* align-content: center; */
+}
+.bc1{
+    text-align: center;
+}
+.bcred{
+    color: red;
+}
+.bcfader{
+position: relative;
+left: 650px;
+top: -250px;
+}
+.bch2{
+    color: white;
+    font-size: 20px;
+}
+.bcp1{
+    color: white;
+}
+.bcb1{
+    background-color: rgb(63, 93, 18);
+    color: white;
+    font-size: 20px;
+    height: 50px;
+    width: 250px;
+    border:none;
+    border-radius: 25px;
+}
+#bci{
+    background-color: white;
+    color: black;
+    border-radius: 50%;
+}
+.bcb1:hover{
+    background-color: black;
+    border: 1px solid white;
+}
+/* }\************************************************************* */
+.ho1{
+color: white;
+font-size: 20px;
+width: 1000px;
+text-align:center;
+position: relative;
+left: 150px;
+}
+.ho1s{
+    font-size: 35px;
+}
+.wci{
+    background-color: white;
+    width: 350px;
+    height: 230px;
+    border-radius: 20px;
+    text-align: center;
+}
+.wimg{
+    background-color: white;
+    width: 60px;
+    position: relative;
+    top: 25px;
+}
+.wred{
+    color: red;
+    background-color: white;
+    position: relative;
+    top: 35px;
+    font-size: 10px;
+}
+.wh1{
+background-color: white;
+position: relative;
+top:40px ;
+font-size: 20px;
+}
+.wsp{
+    font-size: 40px;
+    background-color: white;
+}
+.wrow{
+    display: flex;
+    justify-content: space-evenly;
+}
+.wc7{
+    display: flex;
+    justify-content: center;
+}
+.ldiv {
+    text-align: center;
+    color: white;
+
+}
+.footimg{
+    background-color: black;
+}
+.footp{
+    color: white;
+width: 450px;
+}
+.foota>a{
+    text-decoration: none;
+    color: white;
+    font-size: 25px;
+}
+.aul1>ul>li>a{
+    position: relative;
+    left: 500px;
+    top: -200px;
+    color: white;
+    font-size: 25px;
+    display: flex;
+    text-decoration: none;
+}
+
+.footerdiv{
+    display: flex;
+    justify-content:space-evenly;
+}
+.footnumber>ul>li{
+    color: white;
+    position: relative;
+    left: 700px;
+    list-style: none;
+    top: -380px;
+}
+.footimh>ul>li>i{
+    background-color: red;
+    font-size: 30px;
+    border-radius: 50px;
+}
+.footimh>ul>li{
+color: white;
+position: relative;
+left: 1050px;
+top: -750px;
+list-style: none;
+
+}
+.cp3>p>i{
+    color: white    ;
+}
